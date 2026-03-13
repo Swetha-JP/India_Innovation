@@ -1,0 +1,23 @@
+credentials:
+  usernames:
+    admin:
+      email: admin@mantrimitra.gov.in
+      name: Administrator
+      password: $2b$12$KIXqRzKvLqKvLqKvLqKvLuGZxH5YvYvYvYvYvYvYvYvYvYvYvYvYu  # Password: admin123
+    minister:
+      email: minister@mantrimitra.gov.in
+      name: Minister
+      password: $2b$12$KIXqRzKvLqKvLqKvLqKvLuGZxH5YvYvYvYvYvYvYvYvYvYvYvYvYu  # Password: minister123
+    officer:
+      email: officer@mantrimitra.gov.in
+      name: Government Officer
+      password: $2b$12$KIXqRzKvLqKvLqKvLqKvLuGZxH5YvYvYvYvYvYvYvYvYvYvYvYvYu  # Password: officer123
+
+cookie:
+  expiry_days: 30
+  key: mantrimitra_auth_key_2024
+  name: mantrimitra_auth_cookie
+
+preauthorized:
+  emails:
+  - admin@mantrimitra.gov.in

@@ -1,0 +1,12 @@
+streamlit==1.31.0
+langchain==0.1.10
+langchain-community==0.0.24
+langgraph==0.0.26
+ollama==0.1.7
+pypdf2==3.0.1
+python-docx==1.1.0
+sqlite3-python==1.0.0
+requests==2.31.0
+pandas==2.2.0
+plotly==5.18.0
+pydantic==2.6.1
